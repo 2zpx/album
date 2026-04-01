@@ -1,0 +1,14 @@
+body {
+    font-family: Arial;  
+}
+
+header{
+    background-color: rgb(255, 162, 48);
+    color: black;
+    padding: 10px;
+    text-align: center;
+}
+h1 {
+    font-size: 50px;
+    color: rgb(200, 152, 48);
+}
